@@ -1,0 +1,6 @@
+{
+  "name": "Santa Bangla Video Call",
+  "description": "A magical live video calling app for kids where Santa Claus listens to Bangla speech and responds warmly in fluent Bengali.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
